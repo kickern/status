@@ -14,13 +14,17 @@ sites:
   - name: TFVHH (DE)
     url: https://kickern-hamburg.de
   - name: NTFV (DE)
-    url: https://ntfv.de
+    url: https://www.ntfv.de
   - name: TFVB (DE)
-    url: https://tfvb.de/
+    url: https://tfvb.de
   - name: NWTFV (DE)
     url: https://nwtfv.com
   - name: STFV (DE)
     url: https://stfv.de
+  - name: MTFV (DE)
+    url: https://mtfv.de
+  - name: TFVBW (DE)
+    url: https://www.tfvbw.de
   - name: NTVB (NL)
     url: https://tafelvoetbal.nl
 
