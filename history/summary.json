@@ -4,9 +4,9 @@
     "url": "https://push.kickern.online/health",
     "icon": "https://icons.duckduckgo.com/ip3/push.kickern.online.ico",
     "slug": "push-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -15,7 +15,9 @@
     "timeWeek": 491,
     "timeMonth": 529,
     "timeYear": 474,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-26": 0
+    }
   },
   {
     "name": "Website",
@@ -95,7 +97,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ntfv.de.ico",
     "slug": "ntfv-de",
     "status": "up",
-    "uptime": "99.58%",
+    "uptime": "99.59%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -104,7 +106,7 @@
     "timeDay": 785,
     "timeWeek": 1669,
     "timeMonth": 1443,
-    "timeYear": 1877,
+    "timeYear": 1874,
     "dailyMinutesDown": {
       "2026-01-08": 35,
       "2026-01-09": 41,
