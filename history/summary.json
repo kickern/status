@@ -4,19 +4,19 @@
     "url": "https://push.kickern.online/health",
     "icon": "https://icons.duckduckgo.com/ip3/push.kickern.online.ico",
     "slug": "push-service",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 473,
-    "timeDay": 359,
-    "timeWeek": 491,
-    "timeMonth": 529,
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "85.79%",
+    "uptimeWeek": "97.97%",
+    "uptimeMonth": "99.53%",
+    "uptimeYear": "99.96%",
+    "time": 474,
+    "timeDay": 473,
+    "timeWeek": 503,
+    "timeMonth": 533,
     "timeYear": 474,
     "dailyMinutesDown": {
-      "2026-12-26": 0
+      "2026-12-26": 205
     }
   },
   {
@@ -34,7 +34,7 @@
     "timeDay": 392,
     "timeWeek": 468,
     "timeMonth": 506,
-    "timeYear": 531,
+    "timeYear": 529,
     "dailyMinutesDown": {}
   },
   {
@@ -52,7 +52,7 @@
     "timeDay": 803,
     "timeWeek": 5520,
     "timeMonth": 3296,
-    "timeYear": 1421,
+    "timeYear": 1422,
     "dailyMinutesDown": {}
   },
   {
@@ -70,7 +70,7 @@
     "timeDay": 712,
     "timeWeek": 1504,
     "timeMonth": 1240,
-    "timeYear": 1039,
+    "timeYear": 1038,
     "dailyMinutesDown": {}
   },
   {
@@ -88,7 +88,7 @@
     "timeDay": 715,
     "timeWeek": 1860,
     "timeMonth": 1461,
-    "timeYear": 1066,
+    "timeYear": 1065,
     "dailyMinutesDown": {}
   },
   {
@@ -106,7 +106,7 @@
     "timeDay": 785,
     "timeWeek": 1669,
     "timeMonth": 1443,
-    "timeYear": 1874,
+    "timeYear": 1871,
     "dailyMinutesDown": {
       "2026-01-08": 35,
       "2026-01-09": 41,
@@ -181,7 +181,7 @@
     "timeDay": 575,
     "timeWeek": 1197,
     "timeMonth": 1031,
-    "timeYear": 1351,
+    "timeYear": 1345,
     "dailyMinutesDown": {
       "2026-02-24": 24
     }
@@ -201,7 +201,7 @@
     "timeDay": 562,
     "timeWeek": 1475,
     "timeMonth": 1188,
-    "timeYear": 885,
+    "timeYear": 884,
     "dailyMinutesDown": {}
   },
   {
@@ -255,7 +255,7 @@
     "timeDay": 1096,
     "timeWeek": 1163,
     "timeMonth": 1209,
-    "timeYear": 1919,
+    "timeYear": 1917,
     "dailyMinutesDown": {
       "2026-01-08": 35,
       "2026-01-11": 16,
